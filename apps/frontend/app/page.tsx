@@ -1,9 +1,11 @@
-import { Button } from "@/components/ui/button";
+// import { Button } from "@/components/ui/button";
+import PdfExtractor from "./components/PdfExtractor";
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <Button variant="secondary">NextJS Application</Button>
+    <div className="font-sans flex items-center justify-items-center min-h-screen p-8">
+      {/* <Button variant="secondary">NextJS Application</Button> */}
+      <PdfExtractor />
     </div>
   );
 }
